@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FV_ICT10_Q1Seatwork1_Manahan_Samantha</title>
+        <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">;
+<script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"> </script>
+<style>
+
+     .contact-container {
+      background: white;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      width: 400px;
+      margin-top: 50px;  
+     }
+      button {
+      width: 100%;
+      background-color: #0078ff;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 16px;
+      margin-top: 20px;
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #005ecc;
+    }
+    input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: inherit;
+  }
+  .container1{
+      background-color: #0c0999;
+  	  text-align:center;
+ }
+      nav {
+  background: #ffffff;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(122, 5, 28, 0.2);
+}
+.nav-left,
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-left a {
+  text-decoration: none;
+  color: #a31919;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.nav-left a:hover {
+  background-color: #030303;
+}
+
+.nav-right input[type="text"] {
+  padding: 6px;
+  border-radius: 8px;
+  border: 1px solid #ff85a2;
+}
+
+.nav-right button {
+  padding: 6px 10px;
+  background: white;
+  border: 1px solid #ff85a2;
+  border-radius: 8px;
+  color: #ba82e8;
+  font-weight: bold;
+  cursor: pointer;
+}
+ .hello-icon {
+      width: 30px;
+      height: 30px;
+    }
+    .form{
+
+     margin-top: 100px;  
+}
+   .contact-info{
+    background: white;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      width: 400px;
+      margin-top: 10px;  
+      line-height: 1.6;
+     
+
+
+   }
+
+</style>
+<body>
+    <nav>
+  <div class="nav-left">
+    <a href="index.html"><img class="hello-icon" src="https://i.pinimg.com/originals/3d/09/fc/3d09fcca64d88fe7dfeecd80280b51e8.gif"> About Us</a>
+    <a href="indexST.html">Order</a>
+    <a href=".html">Contact Us</a>
+
+  </div>
+  <div class="nav-right">
+    <input type="text" placeholder="search..." />
+    <button>Search</button>
+  </div>
+</nav>
+<div class="contact-container">
+    <h2>Contact Us☎️</h2>
+    <form id="contactForm">
+      <label for="name">Name:</label>
+      <br>
+      <input type="text" id="name" name="name" placeholder="Your name" required>
+      <br><br>
+
+      <label for="email">Email:</label>
+      <br>
+      <input type="email" id="email" name="email" placeholder="Your email" required>
+      <br><br>
+
+      <label for="message">Message:</label>
+      <br>
+      <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+      <br><br>
+
+      <button type="submit">Send Message</button>
+      <div class="success-message" id="successMessage" style="display:none;">
+        <br>
+      </div>
+    </form>
+  </div>
+  <div class="contact-info">
+      <h3>Get in Touch With Us!📞 </h3>
+      <p><strong>Phone:</strong><br> +63 123 456 7890</p>
+      <p><strong>Address:</strong><br> 123 Sesame Street, Manila, Philippines</p>
+      <p><strong>Hours:</strong><br> Mon–Fri: 9AM – 5PM</p>
+    </div>
+  </div>
+  </body>
+  
